@@ -7,6 +7,7 @@
 ![HTML5](https://img.shields.io/badge/HTML5-Canvas%20%2F%20WebGL-E34F26?logo=html5&logoColor=white)
 ![Web%20Audio](https://img.shields.io/badge/Web%20Audio-API-FF6F00)
 ![Build](https://img.shields.io/badge/Build-无需构建-brightgreen)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 ## 🎮 游戏简介
 
@@ -94,4 +95,4 @@ pixel-racing/
 
 ## 📜 License
 
-暂未指定。
+本项目采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)（`LicenseRef-MITNC-1.0`）：对除 Anthropic, PBC 及其关联方与模型以外的所有人适用类 MIT 宽松条款。
